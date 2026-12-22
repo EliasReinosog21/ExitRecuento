@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi colección EXIT · Ediciones en español</title>
+<style>
+*{box-sizing:border-box}body{--teal:#075d55;--ink:#162e30;--sub:#506868;--line:#dce3df;--gold:#ffce77;background:#f4f4ee;color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif;margin:0}button,input,select,textarea{font:inherit;color:inherit}button,a,select,input[type=checkbox]{cursor:pointer}button{background:none;border:0;padding:0}button,a,select{touch-action:manipulation}a{color:var(--teal);text-underline-offset:3px}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #df8d28;outline-offset:2px}svg{vertical-align:middle;flex:none}.icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.wrap{width:min(1180px,93%);margin:auto}.flex,.btn,.tools,.actions,.tabs,.title,.meta,.stat,.metric,footer,.heading,.search,.check,.edit,.note,.stats{display:flex;align-items:center;gap:8px}.bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:8px}.brand{font-weight:750;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;gap:10px}.brand>span{background:var(--teal);color:#fff8d8;border-radius:10px;display:grid;place-items:center;width:34px;height:34px}.brand svg{width:22px;height:22px}.btn{justify-content:center;font-size:14px;font-weight:600;padding:9px 14px;border:1px solid #cbd6d1;background:#fff;border-radius:9px}.btn:hover{background:#eff8f4}.soft{border-color:transparent;background:transparent}.primary,.primary:hover{background:var(--teal);border-color:var(--teal);color:white}.primary:hover{filter:brightness(1.12)}#saved{font-size:13px;margin-right:12px;color:var(--sub);gap:5px}#saved .icon{color:var(--teal)}.hero{border-radius:19px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 79% 64%,#135955,#0d3c3a 39%,#092f30 87%);color:#fffdf2;padding:29px 38px 32px}.hero:after{content:"";position:absolute;inset:8px;border:1px solid #c6e5ce26;border-radius:13px;pointer-events:none}.eyebrow,.heading,.smalltitle{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}.eyebrow{color:#b8d9ce;letter-spacing:2px;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:2px;background:var(--gold)}h1{font:normal clamp(40px,4.6vw,63px)/1.12 Georgia,serif;margin:6px 0 23px;letter-spacing:-2.2px}h1 strong{color:var(--gold);font:bold .95em/1 Georgia,serif;letter-spacing:-2px}.stats{gap:0;align-items:stretch}.stat{flex-direction:column;align-items:flex-start;gap:0;padding:0 clamp(20px,3vw,46px);border-left:1px solid #bbdcd13d}.stat:first-child{padding-left:0;border:0}.metric{font-size:28px;font-weight:600;line-height:1.1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}.metric svg{color:var(--gold);width:21px;height:21px}.stat>span{font-size:13px;color:#cee2dd;margin-top:5px}.wheel{position:absolute;z-index:-1;right:2%;width:385px;height:385px;top:52%;transform:translateY(-50%) rotate(14deg);opacity:.95}.rays{position:absolute;inset:0;z-index:-2;width:100%;height:100%}.tabs{gap:25px;overflow:auto;scrollbar-width:thin;border-bottom:1px solid #d0d9d3;margin-top:10px}.tabs button{font-size:14px;padding:16px 1px 14px;flex:none;font-weight:600;color:var(--sub);border-bottom:3px solid transparent}.tabs button:hover,.tabs button[aria-pressed=true]{color:var(--teal);border-color:var(--teal)}.tabs b{font-size:12px;background:#e2e7e2;margin-left:5px;border-radius:6px;padding:2px 7px}.tabs [aria-pressed=true] b{background:var(--teal);color:white}.tools{gap:10px;margin:19px 0 14px}.search,select{border:1px solid #cfd8d3;background:#fff;border-radius:10px;padding:0 12px;height:42px;font-size:14px;min-width:0}.search{flex:1;color:var(--sub);gap:9px}.search input{color:var(--ink);border:0;background:none;width:100%;outline:none;min-width:0}.search:focus-within{box-shadow:0 0 0 2px var(--teal)}select{cursor:pointer;max-width:100%}.meta{justify-content:space-between;color:var(--sub);font-size:13px;margin-bottom:10px}.link{font-size:13px;color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px}.list{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 13px #193b3706}.grid{display:grid;grid-template-columns:42px minmax(250px,1.2fr) 100px 106px 102px 86px minmax(165px,.8fr);gap:8px;padding:0 20px;align-items:center}.heading{height:44px;background:#e6ede8;color:#3d5956;font-size:10.5px;letter-spacing:1px}.heading>*:nth-child(n+3):nth-child(-n+6){text-align:center}.row{min-height:84px;padding-block:12px;border-top:1px solid #e6ebe8;transition:background .14s}.row:hover{background:#f9fcfa}.row.done{background:#f2f9f5}.num{font-size:13px;font-weight:500;color:#6b7d7b;font-variant-numeric:tabular-nums}.title{gap:14px;min-width:0;text-align:left}.title strong{font-size:15px;line-height:1.3;display:block;font-weight:650}.title:hover strong{text-decoration:underline;text-underline-offset:3px}.sub{font-weight:400;font-size:12px;color:var(--sub);margin-top:5px;display:block}.level{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}.book{width:43px;height:55px;display:block;border-radius:3px 5px 5px 3px;overflow:hidden;box-shadow:0 2px 4px #03191726;flex:none}.date,.season{text-align:center;font-size:14px;font-variant-numeric:tabular-nums}.date span:first-child{text-transform:capitalize}.pill{display:inline-block;font-size:12px;font-weight:650;color:#215953;background:#e8f1ed;border-radius:6px;padding:4px 9px;white-space:nowrap}.special{color:#7b4a16;background:#faf0dd}.check{justify-content:center;cursor:pointer;min-height:42px}.check input{appearance:none;width:23px;height:23px;background:white;border:1.6px solid #acbdb7;border-radius:7px;margin:0;display:grid;place-items:center}.check span,.mobile{display:none}.check input:checked{background:var(--teal);border-color:var(--teal)}.check input:checked:before{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}.check:hover input{border-color:var(--teal);box-shadow:0 0 0 4px #075d5510}.edit{gap:0;position:relative;min-width:0}.edit svg{position:absolute;left:11px;top:12px;color:#778c88;width:16px;height:16px;pointer-events:none}.edit textarea{font-size:13px;line-height:19px;background:#fafbf9;border:1px solid #dfe6e1;border-radius:8px;width:100%;min-height:40px;max-height:180px;resize:vertical;padding:9px 8px 9px 34px;overflow-wrap:anywhere}.edit textarea:focus{background:white;border-color:#197a68;outline:1px solid #197a68}.edit textarea:not(:placeholder-shown){background:#fffaf0;border-color:#ebdfc2}.edit textarea::placeholder{color:#6b7f7b}.empty{text-align:center;padding:45px 8px}.empty .btn{margin:15px auto 0}footer{justify-content:space-between;color:var(--sub);font-size:13px;margin:17px auto 44px;flex-wrap:wrap}dialog{border:0;border-radius:18px;background:#fffef9;color:var(--ink);padding:27px;width:min(540px,94vw);box-shadow:0 18px 80px #051c2266;max-height:90dvh}dialog::backdrop{background:#09282999;backdrop-filter:blur(3px)}dialog .close{float:right;font-size:24px;width:35px;height:35px;background:#eaf0ec;line-height:30px;border-radius:50%}dialog h2{font:normal 29px/1.16 Georgia,serif;margin:4px 38px 16px 0}dialog p,dialog li{font-size:14px}dialog h3{font-size:15px;margin:20px 0 5px}dialog p{margin:10px 0}dialog .actions{flex-wrap:wrap;margin-top:18px}.smalltitle{color:var(--teal);margin-bottom:8px}.note{background:#fff0c9;padding:10px 15px;border-radius:9px;margin:10px auto;font-size:14px}.details{background:#eaf0ec;border-radius:11px;padding:13px 16px;margin:15px 0}.details p{margin:4px auto}#err{color:#932d19}.links{flex-wrap:wrap;gap:7px 14px;font-size:14px}[hidden]{display:none!important}
+@media(max-width:1090px){.grid{grid-template-columns:28px minmax(210px,1.35fr) 80px 85px 87px 70px minmax(150px,1fr);padding-inline:12px;gap:5px}.heading{font-size:10px;letter-spacing:.6px}.title{gap:10px}.wheel{right:-48px}.tools{gap:6px}.search,select{padding-inline:8px;font-size:13px}.edit textarea{font-size:13px;padding-left:10px}.edit svg{display:none}}
+@media(max-width:900px){.wheel{right:-120px;opacity:.55}.tools{display:grid;grid-template-columns:1fr 1fr 1fr}.search{grid-column:1/3}.tools select:last-child{grid-column:2/4}.tabs{gap:20px}.grid{grid-template-columns:32px minmax(195px,1fr) 92px 98px 86px 76px;padding-inline:16px;row-gap:8px}.edit{grid-column:2/-1}.edit svg{display:block}.edit textarea{padding-left:34px;resize:none}.heading span:last-child{display:none}.brand{font-size:11px}.hero{padding-left:26px}.stat{padding-inline:18px}}
+@media(max-width:700px){.wrap{width:92%}.bar{padding:12px 0}.brand{font-size:10px;letter-spacing:1px}.brand>span{width:30px;height:30px}.actions{gap:4px}.btn{padding:9px;font-size:13px}.bar .btn .icon{width:16px}.bar .soft{padding-inline:5px}.actions #saved{display:none}.hero{padding:24px 20px}.eyebrow{font-size:9px;letter-spacing:1.5px}.eyebrow:before{width:16px}.wheel{width:252px;height:252px;right:-124px;top:31%;opacity:.25}h1{font-size:clamp(31px,8vw,44px);letter-spacing:-1.4px;margin:9px 0 20px}.stats{justify-content:space-between}.stat{padding:0 0 0 4%}.stat>span{font-size:11.5px}.metric{font-size:23px;gap:5px}.metric svg{height:16px;width:16px}.tabs{margin-top:3px;gap:16px}.tabs button{font-size:13px;padding-top:15px;padding-bottom:11px}.tools{margin:14px 0 10px;grid-template-columns:1fr 1fr;gap:7px}.search,.tools select:last-child{grid-column:1/-1}.tools select{width:100%;height:38px}.meta{font-size:12px}.heading{display:none}.row{display:grid;grid-template-columns:1fr 1fr;padding:14px 15px;gap:6px 10px;position:relative}.num{position:absolute;top:15px;right:13px;font-size:12px}.title{grid-column:1/-1;padding-right:24px;gap:12px}.row:first-child{border:0}.season,.date{text-align:left;font-size:13px}.season{grid-row:2;grid-column:2}.date{grid-row:2;grid-column:1}.mobile{display:inline;color:var(--sub)}.check{padding:6px;min-height:40px;background:#f3f6f3;border-radius:8px}.check:has(input:checked){background:#dfeee6;color:#075d55}.check input{width:21px;height:21px}.check span{display:block;font-size:13px;font-weight:600}.edit{grid-column:1/-1}.edit textarea,.search input{font-size:16px}.edit textarea::placeholder{font-size:14px}.book{width:39px;height:50px}footer{font-size:12px}.pill{font-size:12px}.brand .wide{display:none}}
+@media(max-width:390px){.brand{letter-spacing:.4px}.brand>span{display:none}.bar .btn{padding:7px}.stat{padding-left:8px}.stat>span{font-size:10px}.metric{font-size:21px}.hero{padding-inline:16px}.metric svg{display:none}.eyebrow{letter-spacing:1px}.title strong{font-size:14px}}
+@media(max-width:900px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools select:last-child{grid-column:auto}.tools select{width:100%}.search{grid-column:1/-1}}
+@media(max-width:700px){.brand>span{display:grid}.brand{font-size:11px}.tabs{gap:8px 16px;flex-wrap:wrap;padding:10px 0 6px}.tabs button{padding:5px 0;border-width:2px}.tabs b{margin-left:2px}.tools select{font-size:13px}.bar .actions{gap:6px}}
+@media(max-width:490px){#sort{font-size:12px}.tools select{padding-left:5px;padding-right:1px}.tabs{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:3px}.tabs button{font-size:12px;text-align:left}.tabs b{padding:2px 4px}.tools #sort{font-size:13px}}
+@media(max-width:365px){.tabs button{font-size:11px}.tools select,.tools #sort{font-size:11px}.brand>span{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="bar">
+<div class="brand flex"><span data-ic="key"></span><div>Juegos<span class="wide"> de mesa</span></div></div>
+<div class="actions"><span id="saved" class="flex" role="status"></span><button id="source" class="btn soft"><span data-ic="info"></span>Fuentes</button><button id="backup" class="btn"><span data-ic="save"></span>Respaldo</button></div>
+</header>
+<main>
+<section class="hero">
+<svg class="rays" viewBox="0 0 1200 250" preserveAspectRatio="none" aria-hidden="true"></svg>
+<svg class="wheel" viewBox="-210 -210 420 420" aria-hidden="true"></svg>
+<div class="eyebrow">Ediciones en español · 2017–2026</div>
+<h1>Mi colección <strong>EXIT</strong></h1>
+<div class="stats" id="stats"></div>
+</section>
+<div id="warning" hidden class="note">Este navegador no permite guardar cambios aquí. Descarga un respaldo antes de cerrar la página.</div>
+<nav aria-label="Estado de la colección" class="tabs" id="tabs"></nav>
+<div class="tools">
+<label class="search"><span data-ic="search"></span><input id="q" type="search" placeholder="Buscar título o comentario" aria-label="Buscar título o comentario"></label>
+<select id="season" aria-label="Temporada"><option value="">Temporadas</option></select>
+<select id="year" aria-label="Año en español"><option value="">Todos los años</option></select>
+<select id="level" aria-label="Dificultad"><option value="">Todos los niveles</option></select>
+<select id="sort" aria-label="Orden"><option value="es">Publicación en español ↑</option><option value="rev">Más recientes primero</option><option value="de">Publicación original ↑</option><option value="temp">Temporada original</option><option value="name">Título de A a Z</option></select>
+</div>
+<div class="meta"><div class="flex"><span id="count" aria-live="polite"></span><button id="reset" class="link" hidden>Limpiar filtros</button></div><button class="link" id="criteria">¿Cómo se ordenan?</button></div>
+<div class="list">
+<div class="grid heading" aria-hidden="true"><span>N.º</span><span>Juego</span><span>En español</span><span>Temporada</span><span>Comprado</span><span>Jugado</span><span>Comentarios</span></div>
+<div id="rows"></div>
+</div>
+</main>
+<footer><span>Actualizado el 22 de diciembre de 2026 · Pulsa un título para ver su ficha y las fuentes.</span><button class="link" id="top">Volver arriba ↑</button></footer>
+</div>
+<dialog id="dialog" aria-labelledby="modalTitle"><button class="close" aria-label="Cerrar">×</button><div id="inner"></div></dialog>
+<input type="file" accept=".json,application/json" id="file" hidden>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const urls={"j17":"https://www.jugamostodos.org/index.php/noticias-en-espana/en-produccion/7932-en-produccion-jda-2017-septiembre-2016-agosto-2017","j18":"https://jugamostodos.org/index.php/noticias-en-espana/en-produccion/9145-en-produccion-jda-2018-septiembre-2017-agosto-2018","j19":"https://www.jugamostodos.org/index.php/noticias-en-espana/en-produccion/10244-en-produccion-jda-2019","j20":"https://www.jugamostodos.org/index.php/noticias-en-espana/en-produccion/11222-en-produccion-jda-2020-septiembre-2019-agosto-2020","j21":"https://jugamostodos.org/index.php/noticias-en-espana/en-produccion/12299-en-produccion-jda-2021-septiembre-2020-agosto-2021","robo":"https://boardgamegeek.com/boardgameversion/551636/spanish-edition","faro":"https://donmeeple.com/exit-puzzle-faro-solitario-juego-mesa/","nov":"https://donmeeple.com/exits-lanzamientos-noviembre-2021/","puerta":"https://boardgamegeek.com/boardgameversion/626518/spanish-edition","lab":"https://www.casadellibro.com/papeleria-exit-el-laberinto-maldito/8436589627161/13292333","ring":"https://boardgamegeek.com/boardgameversion/626520/spanish-edition","j23":"https://jugamostodos.org/index.php/noticias-en-espana/en-produccion/14430-en-produccion-jda-2023","kids":"https://dungeonmarvels.com/exit-kids-acertijos-en-la-jungla-75583.html","sher":"https://dungeonmarvels.com/exit-la-desaparicion-de-sherlock-holmes-75584.html","j24":"https://www.jugamostodos.org/index.php/noticias-en-espana/en-produccion/15357-en-produccion-jda-2024-septiembre-2023-agosto-2024","adv":"https://www.generacionx.es/exit-calendario-de-adviento-id-030010205","fuga":"https://gameplaymini.com/exit-resena/","cat":"https://jugamostodos.org/index.php/noticias-en-espana/en-produccion/15949-exit-aventuras-en-catan","ad2":"https://deviramericas.com/lanzamiento/exit-calendario-de-adviento-la-carrera-intergalactica-8436625613899/","j26":"https://jugamostodos.org/index.php/juegos-en-produccion","de":"https://brettspielbox.de/spielefamilie-exit/","wiki":"https://de.wikipedia.org/wiki/Exit_%E2%80%93_Das_Spiel","us":"https://thamesandkosmos.com/collections/all?page=6","es":"https://devir.com.ar/exit","am":"https://deviramericas.com/juegos/exit/","future":"https://nuevaremesa.es/exit-amsterdam-nuevo-exit-ambientado-en-amsterdam/","cl":"https://devir.cl/exit-la-caba-a-abandonada","dm":"https://dungeonmarvels.com/exit-calendario-de-adviento-la-estrella-desaparecida-89606.html","shop":"https://tablerum.com/catalogo-de-juegos?f%5B0%5D=field_editorial%3Adevir&f%5B1%5D=taxonomy_catalog%3A18&p=8&page=4"};
+const data=[
+// Identificador estable, edición española, original, temporada alemana o línea, nivel, título, referencia, ilustración
+['cabana',201708,201610,1,2,'La cabaña abandonada','j17','M3 12L12 4L21 12M5 11V21H19V11M10 21V14H14V21M16 7V3H19V10'],
+['faraon',201708,201610,1,3,'La tumba del faraón','j17','M2 20L12 4L22 20ZM12 4L15 20M8 10H13M2 5H6M4 3V7'],
+['lab',201708,201610,1,2,'El laboratorio secreto','j17','M8 3H16M10 3V10L4 19Q3 21 6 21H18Q21 21 20 19L14 10V3M7 14H17M10 17H11'],
+['castillo',201806,201705,2,3,'El castillo prohibido','j18','M3 21V5H6V8H9V5H11V11H14V5H17V8H20V5H21V21ZM10 21V17A2 2 0 0 1 14 17V21M6 12V14M18 12V14'],
+['isla',201806,201705,2,2,'La isla olvidada','j18','M2 21Q11 16 22 21M11 18Q14 14 12 8Q7 7 5 13M12 8Q17 6 20 12M12 8Q10 3 4 6M12 8Q14 2 20 4'],
+['polar',201806,201705,2,2,'La estación polar','j18','M12 2V22M3 7L21 17M3 17L21 7M9 4L12 7L15 4M9 20L12 17L15 20M3 10L7 9L6 5M18 19L17 15L21 14M3 14L7 15L6 19M18 5L17 9L21 10'],
+['tesoro',201810,201710,3,1,'El tesoro hundido','j19','M3 11V9Q3 5 7 5H17Q21 5 21 9V11M3 11H21V20H3ZM10 11V15H14V11M6 11V20M18 11V20'],
+['orient',201810,201710,3,3,'Muerte en el Orient Express','j19','M5 15V6Q5 3 8 3H16Q19 3 19 6V15Q19 17 17 17H7Q5 17 5 15ZM5 10H19M12 10V4M8 14H9M15 14H16M8 17L4 22M16 17L20 22M6 20H18'],
+['catacumbas',201908,201811,5,2,'Las catacumbas del terror','j19','M8 21V17C0 13 3 3 12 3C21 3 24 13 16 17V21ZM11 18V21M14 18V21M8 11a1 1 0 1 0 .1 0M16 11a1 1 0 1 0 .1 0M12 14V15'],
+['museo',201911,201806,4,1,'El museo misterioso','j20','M2 9L12 3L22 9ZM5 12V18M10 12V18M14 12V18M19 12V18M2 21H22'],
+['mansion',201911,201802,4,2,'La mansión siniestra','j20','M3 21H21M5 21V9H19V21M4 9L7 4H17L20 9M10 21V16H14V21M8 12V13M12 12V13M16 12V13M14 4V2'],
+['feria',202010,201904,6,1,'La feria terrorífica','j21','M12 2A8 8 0 1 0 12.01 2M12 2V10L5 22M12 10L19 22M4 10H20M6 5L18 15M6 15L18 5M4 22H20'],
+['casa',202010,201710,3,1,'La casa de los enigmas','j21','M2 11L12 3L22 11M5 10V21H19V10M10 12C10 8 16 9 14 12L12 14V15M12 18H12.1'],
+['vuelo',202102,201910,7,1,'Vuelo hacia lo desconocido','j21','M12 2Q14 2 14 9L22 14V16L14 14L13 19L16 21V22L12 21L8 22V21L11 19L10 14L2 16V14L10 9Q10 2 12 2Z'],
+['robo',202102,201910,7,2,'Robo en el Misisipi','robo','M2 13H22L18 19H6ZM5 13V8H19V13M8 8V3H11V8M14 8V3H17V8M2 21Q5 23 8 21Q11 23 14 21Q17 23 21 21'],
+['faro',202110,202005,'Puzzle',2,'El faro solitario','faro','M7 21L10 9H14L17 21ZM8 9H16M10 9V5H14V9M8 5L12 2L16 5M2 4L6 6M18 6L22 4M9 14L16 17M4 21H20'],
+['templo',202111,202005,'Puzzle',1,'El templo perdido','nov','M2 21V18H5V15H7V11H9V6H15V11H17V15H19V18H22V21ZM12 12V20M7 6H17M10 3H14'],
+['bosque',202111,202005,8,1,'El bosque encantado','nov','M12 2L6 10H9L4 16H8L4 20H20L16 16H20L15 10H18ZM12 20V22M3 5H6M4.5 3.5V6.5M19 4H22M20.5 2.5V5.5'],
+['cementerio',202111,202005,8,2,'El cementerio de las tinieblas','nov','M3 21H21M5 21V10A7 7 0 0 1 19 10V21M12 8V16M9 11H15'],
+['puerta',202210,202010,9,2,'La puerta entre los mundos','puerta','M4 21V10A8 8 0 0 1 20 10V21ZM7 21V10A5 5 0 0 1 17 10V21M12 9L13 12L16 13L13 14L12 17L11 14L8 13L11 12Z'],
+['laberinto',202210,202101,9,1,'El laberinto maldito','lab','M3 10V3H21V17H17V8H8V16H12V12M3 14V21H21M12 3V8M8 16H3'],
+['anillos',202301,202202,11,1,'El Señor de los Anillos: Sombras sobre la Tierra Media','ring','M3 13a9 7 0 1 0 18 0a9 7 0 1 0 -18 0M3 13Q12 21 21 13M12 2V4M5 4L7 6M19 4L17 6'],
+['regreso',202307,202110,10,2,'Regreso a la cabaña abandonada','j23','M3 12L12 4L21 12M5 11V21H19V11M15 15H9L12 12M9 15L12 18'],
+['sherlock',202310,202210,12,2,'La desaparición de Sherlock Holmes','sher','M3 10A7 7 0 1 0 17 10A7 7 0 1 0 3 10M15 15L21 21M7 10Q7 7 10 7'],
+['jungla',202310,202210,'Kids',0,'Acertijos en la jungla','kids','M4 20Q4 3 21 3Q21 20 4 20ZM2 22L16 8M8 16V10M12 12H18'],
+['fortune',202406,202106,9,2,'Secuestro en Fortune City','j24','M12 2L15 8H22L17 13L19 21L12 17L5 21L7 13L2 8H9ZM10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0'],
+['profesor',202406,202206,11,2,'El legado del profesor','j24','M2 7Q7 4 12 7Q17 4 22 7V20Q17 17 12 20Q7 17 2 20ZM12 7V20M5 10H9M15 10H19M5 13H9M15 13H19'],
+['estrella',202509,202309,'Adviento',1,'La estrella desaparecida','dm','M3 8H21V21H3ZM3 8L2 5L20 2L21 5ZM8 4L6 7M15 3L13 6M12 10L13 13H16L14 15L15 18L12 16L9 18L10 15L8 13H11Z'],
+['academia',202511,202305,13,1,'La academia de las artes mágicas','fuga','M3 21L15 9L17 11L5 23ZM16 2L17 5L20 6L17 7L16 10L15 7L12 6L15 5ZM6 4V10M3 7H9M19 14V20M16 17H22'],
+['fuga',202511,202310,13,3,'La fuga','fuga','M5 10H19V21H5ZM8 10V6A4 4 0 0 1 16 6M12 14V17M3 2V6M21 2V6'],
+['catan',202603,202503,15,1,'Aventuras en CATAN','cat','M3 7L12 2L21 7V17L12 22L3 17ZM7 12L12 8L17 12M9 11V16H15V11'],
+['venecia',202603,202405,14,2,'Conspiración en Venecia','cat','M2 6Q12 11 22 6Q21 20 15 17L12 14L9 17Q3 20 2 6ZM6 11L10 12L8 13ZM18 11L14 12L16 13Z'],
+['carrera',202609,202409,'Adviento',1,'La carrera intergaláctica','ad2','M8 13Q11 4 21 3Q20 13 11 16ZM10 9L5 10L2 14L8 13M15 15L14 20L10 22L11 16M7 17L3 21M15 8A1 1 0 1 0 15.1 8']
+];
+const levels=['Infantil','Principiante','Avanzado','Experto'], months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const games=data.map(([id,es,de,s,l,t,ref,path],i)=>({id,es,de,s,l,t,ref,path,n:i+1,main:typeof s==='number'}));
+const remarks={
+faro:'La edición de Devir ya circulaba en octubre de 2021. La referencia es una reseña contemporánea. El día de salida queda sin confirmar.',
+puerta:'BoardGameGeek registra octubre de 2022 para la edición en español. Jugamos Tod@s la recoge en julio de 2023. Aquí se usa la fecha de la ficha de edición.',
+laberinto:'Casa del Libro registra octubre de 2022. Jugamos Tod@s lo incluye en noviembre de ese año.',
+jungla:'EXIT Kids es una línea infantil independiente. Esta caja permite repetir la partida.',
+sherlock:'Dungeon Marvels indica octubre de 2023. El registro de Jugamos Tod@s corresponde a noviembre.',
+estrella:'Dos tiendas fechan la salida en septiembre de 2025. Jugamos Tod@s lo recoge en noviembre. Se usa la primera fecha comercial encontrada.',
+catacumbas:'La aventura se divide en dos partes que se venden en una misma caja.',
+regreso:'Es una aventura diferente de La cabaña abandonada. Puedes registrar ambas por separado.',
+carrera:'El calendario reúne 24 retos en una caja. Devir Américas y Jugamos Tod@s registran septiembre de 2026.'
+};
+const icons={
+key:'M14 4a5 5 0 1 0 7 7a5 5 0 0 0-7-7M13 11L3 21M5 19L3 17M8 16L6 14M17 7L18 8',
+save:'M12 3V15M7 10L12 15L17 10M4 15V20H20V15',
+info:'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 11V16M12 8H12.01',
+check:'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M8 12L11 15L16 9',
+search:'M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0M15 15L21 21',
+box:'M3 7L12 2L21 7V17L12 22L3 17ZM3 7L12 12L21 7M12 12V22M7 5L16 10',
+bag:'M4 8H20L21 21H3ZM8 10V6a4 4 0 0 1 8 0V10',
+play:'M4 12a8 8 0 1 0 16 0a8 8 0 1 0-16 0M10 8.5V15.5L15.5 12Z',
+clock:'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 6V12L16 14',
+edit:'M4 16L16 4Q18 2 20 4Q22 6 20 8L8 20L3 21ZM14 6L18 10',up:'M12 15V3M7 8L12 3L17 8M4 15V20H20V15'};
+function ic(i){return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[i]+'"/></svg>'}
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+function draw(){
+let ring='',ray='';const loop=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+for(let i=0;i<30;i++)ray+='<path d="M '+(360+i*15)+' 270 C '+(750+i*4)+' 165 '+(520+i*11)+' 75 '+(670+i*12)+' -30" stroke="#9abda4" fill="none" opacity=".12"/>';
+document.querySelector('.rays').innerHTML=ray;
+for(let r of [201,196,188,164,159,124,120,112,87,81,48,43])ring+='<circle r="'+r+'" stroke-width="'+(r==159?2:1)+'" opacity="'+(r%2?.69:.37)+'"/>';
+ring+=loop(120,i=>'<path transform="rotate('+3*i+')" d="M0 -187v'+(i%5?7:18)+'" opacity=".73"/>');
+ring+=loop(20,i=>'<g transform="rotate('+18*i+')"><path d="M0 -158v32" opacity=".4"/><text transform="rotate(9)" y="-136" font-family="Georgia" font-size="17" fill="#fbd484" stroke="none" text-anchor="middle">'+('7319584260'[i%10])+'</text></g>');
+ring+=loop(12,i=>'<g transform="rotate('+i*30+')"><path d="M0 -113v26" opacity=".5"/><g transform="rotate(15) translate(0 -99)"><path d="'+['M-7 6L0 -6L7 6Z','M0 -7L6 0L0 7L-6 0Z','M-5 -5h10v10h-10Z','M-6 0a6 6 0 1 0 12 0a6 6 0 1 0 -12 0'][i%4]+'"/></g></g>');
+ring+=loop(16,i=>'<path transform="rotate('+22.5*i+')" d="M-4 -54L0 -'+(i%2?66:78)+'L4 -54Z" fill="#edce89" opacity="'+(i%2?.35:.79)+'"/>');
+document.querySelector('.wheel').innerHTML='<g fill="none" stroke="#eac579">'+ring+'<circle r="38" fill="#e9c783"/><path transform="rotate(-14)" d="M-6 3a12 12 0 1 1 12 0L10 21H-10Z" fill="#103f3c"/></g>';
+}
+draw();
+const key='coleccion.exit.es.v1', pad=n=>String(n).padStart(2,'0');
+function clean(obj){if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error();const out={};for(const g of games){const r=obj[g.id];if(!r||typeof r.c!=='boolean'||typeof r.j!=='boolean'||typeof r.n!=='string')throw Error();out[g.id]={c:r.c,j:r.j,n:r.n}}return out}
+let state=Object.fromEntries(games.map(g=>[g.id,{c:false,j:false,n:''}])),tab='all',locked=false;
+function saved(ok){$('saved').innerHTML=ok?ic('check')+'Guardado local':'Sin guardar';$('warning').hidden=ok}
+function persist(){try{if(locked)throw Error();localStorage.setItem(key,JSON.stringify(state));saved(true)}catch{saved(false)}}
+try{let s=localStorage.getItem(key);if(s)state=clean(JSON.parse(s));persist()}catch{locked=true;saved(false);$('warning').textContent='No se pudieron leer los datos locales. Guarda un respaldo de los cambios antes de cerrar.'}
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const date=(d,short=false)=>months[d%100-1].slice(0,short?3:12)+' '+Math.floor(d/100);
+const label=g=>g.main?'Temporada '+g.s:g.s==='Adviento'?'Calendario de Adviento':('EXIT '+g.s);
+const tabs={all:['Todos',()=>true],have:['Comprados',r=>r.c],done:['Jugados',r=>r.j],todo:['Por jugar',r=>r.c&&!r.j],wish:['Por comprar',r=>!r.c],notes:['Con comentarios',r=>!!r.n.trim()]};
+for(let [id,[title]] of Object.entries(tabs)){
+const b=document.createElement('button');b.innerHTML=title+' <b></b>';b.onclick=()=>{tab=id;render()};b.id='tab-'+id;$('tabs').append(b)}
+const add=(id,label,val)=>$(id).add(new Option(label,val));
+for(let i=1;i<=15;i++)add('season','Temporada '+i,i);
+for(let s of ['Puzzle','Kids','Adviento'])add('season',s,s);
+for(let i=2017;i<=2026;i++)add('year',i,i);
+levels.forEach((s,l)=>add('level',s,l));
+function stats(){
+const nums={};for(let [k,[,fn]] of Object.entries(tabs)){const b=$('tab-'+k);b.setAttribute('aria-pressed',tab===k);b.querySelector('b').textContent=nums[k]=games.filter(g=>fn(state[g.id])).length}
+$('stats').innerHTML=[['all','Juegos','box'],['have','Comprados','bag'],['done','Jugados','play'],['todo','Por jugar','clock']].map(([k,n,i])=>'<div class="stat"><div class="metric">'+ic(i)+'<span>'+nums[k]+'</span></div><span>'+n+'</span></div>').join('');
+}
+function matches(g){
+const q=norm($('q').value.trim()),s=$('season').value,y=$('year').value,l=$('level').value;
+return (!s||s==g.s)&&(!y||y==Math.floor(g.es/100))&&(l===''||+l===g.l)&&tabs[tab][1](state[g.id])&&(!q||norm([g.t,label(g),state[g.id].n].join(' ')).includes(q))}
+const colors=['24544a','a4632a','514077','384766','237776','426886','975338','723d4c','4e4857','396475','643651','975337','345c58','285d81','4c506f','365478','736035','305f47','595369','683c6a','9d5734','4a643c','315750','344461','39734d','8d5133','39526b','9b4845','564982','414f60','946425','176463','394677'];
+function book(g){return '<svg class="book" aria-hidden="true" viewBox="0 0 44 56"><rect width="44" height="56" fill="#'+colors[g.n-1]+'"/><path d="M0 40L44 14V56H0Z" fill="#000" opacity=".1"/><path d="M2 0V56" stroke="#000" stroke-width="3" opacity=".18"/><rect x="5" y="3" width="36" height="50" rx="2" fill="none" stroke="#ffedbf" opacity=".55"/><path d="M10 10H18L23 7L28 10H36M10 46H18L23 49L28 46H36" fill="none" stroke="#ffda90"/><path d="'+g.path+'" transform="translate(9 14) scale(1.16)" stroke="#fff0c9" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'}
+function fit(e){e.style.height='0px';e.style.height=Math.min(180,Math.max(40,e.scrollHeight+2))+'px'}
+function row(g){
+const r=state[g.id],el=document.createElement('article');el.className='grid row'+(r.j?' done':'');el.id='r-'+g.id;
+el.innerHTML='<span class="num">'+pad(g.n)+'</span><button class="title" aria-label="Ver ficha de '+g.t+'">'+book(g)+'<span><strong>'+g.t+'</strong><span class="sub"><i class="level" style="background:'+['#398ca6','#419268','#ce8125','#bc4a45'][g.l]+'"></i>'+levels[g.l]+' · Original '+Math.floor(g.de/100)+'</span></span></button><div class="date"><span class="mobile">ES · </span><span>'+date(g.es,true)+'</span></div><div class="season"><span class="pill '+(g.main?'':'special')+'" title="'+label(g)+'">'+(g.main?'T'+pad(g.s):g.s)+'</span></div>'+
+['Comprado','Jugado'].map((t,i)=>'<label class="check"><input type="checkbox" aria-label="'+t+' · '+g.t+'" data-prop="'+(i?'j':'c')+'"><span>'+t+'</span></label>').join('')+
+'<label class="edit">'+ic('edit')+'<textarea rows="1" placeholder="Añadir comentario" aria-label="Comentarios · '+g.t+'"></textarea></label>';
+el.querySelector('button').onclick=()=>detail(g);
+el.querySelectorAll('input').forEach(box=>{
+const k=box.dataset.prop;box.checked=r[k];box.onchange=()=>{r[k]=box.checked;persist();stats();el.classList.toggle('done',r.j);if(!matches(g))render()}});
+const ta=el.querySelector('textarea');ta.value=r.n;ta.oninput=()=>{r.n=ta.value;fit(ta);persist();stats()};ta.onblur=()=>{if(!matches(g))setTimeout(()=>{if(el.isConnected&&!matches(g))render()},180)};
+return el}
+function render(){
+const list=games.filter(matches);
+const seq=g=>g.main?g.s:99;
+const sort={rev:(a,b)=>b.es-a.es,de:(a,b)=>a.de-b.de,temp:(a,b)=>seq(a)-seq(b)||a.de-b.de,name:(a,b)=>a.t.localeCompare(b.t,'es')};
+if(sort[$('sort').value])list.sort(sort[$('sort').value]);
+stats();$('count').textContent=list.length+' de '+games.length+' juegos';
+$('reset').hidden=tab==='all'&&!['q','year','level','season'].some(k=>$(k).value);
+$('rows').replaceChildren(...list.map(row));
+if(!list.length){$('rows').innerHTML='<div class="empty"><strong>Sin juegos en esta selección</strong><div>'+(tab==='todo'?'Aquí aparecen tus juegos comprados que aún no has jugado.':'Prueba con otro filtro o término de búsqueda.')+'</div><button class="btn">Ver todos los juegos</button></div>';$('rows').querySelector('button').onclick=reset}
+document.querySelectorAll('textarea').forEach(fit)}
+function reset(){for(const k of ['q','year','level','season'])$(k).value='';tab='all';$('sort').value='es';render()}
+$('q').oninput=render;
+for(const k of ['year','level','season','sort'])$(k).onchange=render;
+$('reset').onclick=reset;
+$('top').onclick=()=>window.scrollTo(0,0);
+window.addEventListener('resize',()=>document.querySelectorAll('textarea').forEach(fit));
+const dlg=$('dialog');
+function modal(tag,title,body){$('inner').innerHTML='<div class="smalltitle">'+tag+'</div><h2 id="modalTitle">'+title+'</h2>'+body;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.querySelector('.close').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg){const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dlg.close()}};
+const link=(k,txt)=>'<a href="'+urls[k]+'" target="_blank" rel="noopener noreferrer">'+txt+' ↗</a>';
+const refs={robo:'BoardGameGeek',faro:'Don Meeple',nov:'Don Meeple',puerta:'BoardGameGeek',lab:'Casa del Libro',ring:'BoardGameGeek',kids:'Dungeon Marvels',sher:'Dungeon Marvels',dm:'Dungeon Marvels',fuga:'Gameplay Mini',ad2:'Devir Américas'};
+function detail(g){
+const also={estrella:['adv','Generación X'],carrera:['j26','Jugamos Tod@s'],puerta:['j23','Jugamos Tod@s'],laberinto:['j23','Jugamos Tod@s'],sherlock:['j24','Jugamos Tod@s']}[g.id];
+modal('EXIT · N.º '+pad(g.n),g.t,'<div class="details"><p><b>Edición en español</b> · '+date(g.es)+'</p><p><b>Edición original</b> · '+date(g.de)+'</p><p><b>'+label(g)+'</b> · '+levels[g.l]+'</p></div><p>'+(remarks[g.id]||'')+'</p><h3>Referencias de publicación</h3><div class="flex links">'+link(g.ref,refs[g.ref]||'Jugamos Tod@s')+(also?link(...also):'')+link('de',g.main?'Temporada alemana':'Línea especial')+link('wiki','Cronología original')+'</div><div class="actions"><button id="addNote" class="btn primary">'+ic('edit')+'Editar comentario</button></div>');
+$('addNote').onclick=()=>{dlg.close();$('r-'+g.id).querySelector('textarea').focus()}}
+function sources(){
+modal('Criterios del catálogo','Ediciones y temporadas',
+'<p>Se identificaron 33 cajas físicas de EXIT en español de Devir hasta el 22 de diciembre de 2026. La serie principal reúne 28 títulos. Se suman dos Puzzle, un Kids y dos calendarios de Adviento. Cada caja cuenta una vez, aunque tenga varias partes. Se excluyen las reediciones idénticas, las aplicaciones, los libros y los anuncios sin lanzamiento verificado.</p>'+
+'<h3>¿Qué significa el número?</h3><p>Es la posición en esta lista, ordenada por el mes de publicación o la primera referencia comercial localizada en España. Las fechas de llegada a Chile pueden variar. Dentro de un mismo mes, el orden es orientativo. Los números se mantienen al filtrar u ordenar.</p>'+
+'<h3>¿De dónde salen las temporadas?</h3><p>Las etiquetas T01 a T15 siguen las tandas alemanas que documenta '+link('de','Brettspielbox')+'. Devir publica las cajas en otro orden. Por ejemplo, La casa de los enigmas pertenece a la T03 y llegó al español en 2020. Puzzle, Kids y Adviento se indican por línea. Los paquetes de '+link('us','Thames & Kosmos')+' siguen una numeración distinta.</p>'+
+'<h3>Cómo usar el registro</h3><p>Comprado y jugado son independientes. «Por jugar» muestra las cajas que compraste y aún no jugaste. «Por comprar» reúne todas las que no has marcado como compradas. Las cifras superiores corresponden a la colección completa.</p>'+
+'<h3>Fuentes</h3><p>Pulsa cada título para consultar la fecha, las diferencias entre fuentes y el respaldo de esa edición. Los enlaces externos requieren internet.</p><div class="flex links">'+[["am","Devir Américas"],["es","Devir Argentina"],["shop","Tablerum"],["j26","Jugamos Tod@s"],["wiki","Cronología alemana"],["future","Próximos lanzamientos"]].map(x=>link(...x)).join('')+'</div>')}
+$('source').onclick=$('criteria').onclick=sources;
+function download(text,name,type){const u=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+function backup(){modal('Mi colección','Respaldo de datos','<p>Las marcas y los comentarios se guardan en este navegador. Si cambias de dispositivo, mueves el HTML o borras los datos del navegador, puedes perderlos.</p><p>Guarda un archivo JSON para recuperar las 33 fichas en otra copia del HTML. El CSV sirve para consultar la lista en una planilla.</p><div class="actions"><button class="btn primary" id="export">'+ic('save')+'Descargar JSON</button><button class="btn" id="restore">'+ic('up')+'Importar JSON</button><button class="btn" id="csv">Exportar CSV</button></div><p id="err" role="alert"></p>');
+$('export').onclick=()=>download(JSON.stringify({format:key,when:new Date().toISOString(),games:state},null,2),'Mi_EXIT_'+new Date().toISOString().slice(0,10)+'.json','application/json');
+$('restore').onclick=()=>{$('file').value='';$('file').click()};
+$('csv').onclick=()=>{const rows=[['N.º','Juego','Edición en español','Temporada o línea','Edición original','Nivel','Comprado','Jugado','Comentarios','Fuente de edición'],...games.map(g=>[g.n,g.t,date(g.es),label(g),date(g.de),levels[g.l],state[g.id].c?'Sí':'No',state[g.id].j?'Sí':'No',state[g.id].n,urls[g.ref]])];const quote=s=>'"'+String(s).replace(/^(?=\s*[=+@-])/,"'").replace(/"/g,'""')+'"';download('\ufeff'+rows.map(r=>r.map(quote).join(';')).join('\r\n'),'Mi_EXIT.csv','text/csv;charset=utf-8')}}
+$('backup').onclick=backup;
+$('file').onchange=async()=>{const f=$('file').files[0];if(!f)return;try{let obj=JSON.parse(await f.text());if(obj.format!==key)throw Error();let next=clean(obj.games);
+const a=Object.values(next);
+modal('Respaldo de datos','¿Restaurar la colección?','<p>El respaldo contiene '+a.filter(r=>r.c).length+' juegos comprados, '+a.filter(r=>r.j).length+' jugados y '+a.filter(r=>r.n.trim()).length+' comentarios.</p><p>Al restaurar, se reemplazarán las marcas y los comentarios actuales de todas las cajas.</p><div class="actions"><button id="apply" class="btn primary">Restaurar datos</button><button class="btn" id="cancel">Cancelar</button></div>');
+$('cancel').onclick=backup;$('apply').onclick=()=>{state=next;locked=false;persist();reset();dlg.close()}
+}catch{backup();$('err').textContent='Archivo no válido. Elige un JSON exportado desde esta colección. Tus datos siguen intactos.'}};
+function orderLabel(){const small=window.innerWidth<=490;const os=$('sort').options;os[0].textContent=small?'Edición en español ↑':'Publicación en español ↑';os[1].textContent=small?'Más recientes ↓':'Más recientes primero';os[2].textContent=small?'Edición original ↑':'Publicación original ↑';os[3].textContent=small?'Por temporada':'Temporada original'}
+orderLabel();window.addEventListener('resize',orderLabel);
+render();
+</script>
+</body>
+</html>
